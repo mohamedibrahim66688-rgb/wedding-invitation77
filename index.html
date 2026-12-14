@@ -165,15 +165,18 @@ body{background-image:radial-gradient(ellipse at 50% 0%,rgba(168,132,63,.12),tra
 
 </main>
 
+<audio id="song" src="./music(3).mp3" preload="auto" loop></audio>
 
 <script>
 (function(){
   var cover = document.getElementById('cover');
   var inv = document.getElementById('invitation');
+  var song = document.getElementById('song');
   var opening = false;
   document.getElementById('openBtn').addEventListener('click', function(){
     if (opening) return;
     opening = true;
+    song.play().catch(function(error){ console.warn('Unable to play invitation music.', error); });
     var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
     this.classList.add('open');
     if (window.fwApi) window.fwApi.finale();
