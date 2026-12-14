@@ -44,7 +44,7 @@ body{
   min-height:100vh; min-height:calc(100dvh - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px));
   padding:32px 28px;
 }
-.cover h1{font-size:clamp(52px,16vw,76px); line-height:1.2; margin:10px 0 18px; color:var(--ink)}
+.cover h1{font-size:clamp(52px,16vw,76px); line-height:1.2; margin:10px 0 18px; color:var(--ink); text-transform:capitalize}
 .cover p.text{margin:0 0 34px; color:var(--muted); max-width:300px}
 .btn{
   font:inherit; font-size:19px; font-weight:600; letter-spacing:.06em;
@@ -59,7 +59,7 @@ body{
   @keyframes rise{from{opacity:0; transform:translateY(14px)}to{opacity:1; transform:none}}
 }
 .names{margin:12px 0 14px; font-size:clamp(56px,18vw,84px); line-height:1.15}
-.names span{display:block}
+.names span{display:block; text-transform:capitalize}
 .names .amp{font-size:.55em; color:var(--accent); line-height:1.2}
 .lead{margin:0 auto; max-width:340px; font-size:22px}
 .rule{width:56px; height:1px; border:0; background:var(--accent); margin:30px auto}
